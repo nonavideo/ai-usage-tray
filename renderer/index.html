@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data: https:">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Usage</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <div class="title">
+        <img src="../assets/logo.svg" alt="" class="app-logo" />
+        <h1>AI Usage</h1>
+        <span id="subtitle" class="sub-pill"></span>
+      </div>
+      <div class="header-actions">
+        <button id="refreshAll" class="icon-btn" title="Refresh all">⟳</button>
+        <button id="openSettings" class="icon-btn" title="Settings & meters">⚙</button>
+      </div>
+    </header>
+
+    <main id="dashboardView">
+      <div id="cards"></div>
+    </main>
+
+    <main id="settingsView" hidden>
+      <div class="settings-head">
+        <button id="backBtn" class="btn">← Back</button>
+        <h2>Settings</h2>
+      </div>
+
+      <section class="panel">
+        <h3>Usage meters</h3>
+        <div id="settingsAccounts"></div>
+      </section>
+
+      <section class="panel">
+        <h3>Add meter</h3>
+        <div class="add-form">
+          <input id="customName" placeholder="Name (e.g. Cursor, Copilot, Mistral)" />
+          <input id="customLogin" placeholder="Login URL (optional for manual meter)" />
+          <input id="customUsage" placeholder="Usage page URL (optional)" />
+          <div class="color-row">
+            <span>Color</span>
+            <div id="colorSwatches" class="swatches"></div>
+          </div>
+          <button id="addProviderBtn" class="btn primary">Add meter</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h3>General</h3>
+        <label class="field-row">
+          <span>Auto-refresh</span>
+          <select id="refreshMinutes">
+            <option value="5">5 min</option>
+            <option value="15" selected>15 min</option>
+            <option value="30">30 min</option>
+            <option value="60">60 min</option>
+          </select>
+        </label>
+        <label class="check-row"><input type="checkbox" id="launchAtLogin" /> Start at Windows login</label>
+        <label class="check-row"><input type="checkbox" id="notifyAtLow" checked /> Warn when low</label>
+      </section>
+    </main>
+
+    <footer>
+      <span id="lastUpdated">—</span>
+      <span class="muted-xs">Right-click tray to quit</span>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

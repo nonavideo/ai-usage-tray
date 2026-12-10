@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#111111" stroke="#2B2B2B" stroke-width="2.5"/>
+  <!-- Meter tracks -->
+  <rect x="14" y="16" width="8" height="32" rx="4" fill="#222222"/>
+  <rect x="28" y="16" width="8" height="32" rx="4" fill="#222222"/>
+  <rect x="42" y="16" width="8" height="32" rx="4" fill="#222222"/>
+  <!-- Active remaining usage bars -->
+  <rect x="14" y="26" width="8" height="22" rx="4" fill="#D97757"/>
+  <rect x="28" y="20" width="8" height="28" rx="4" fill="#10A37F"/>
+  <rect x="42" y="30" width="8" height="18" rx="4" fill="#A855F7"/>
+  <!-- Minimal AI sparkle dot -->
+  <path d="M46 11L47.1 13.9L50 15L47.1 16.1L46 19L44.9 16.1L42 15L44.9 13.9L46 11Z" fill="#EDEDED"/>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "name": "ai-usage-tray",
+  "version": "1.0.0",
+  "description": "Lightweight Windows system tray app to track remaining AI subscription usage (Claude, ChatGPT/Codex, OpenCode, Gemini, Antigravity, and custom meters)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "keywords": [
+    "electron",
+    "system-tray",
+    "ai",
+    "claude",
+    "chatgpt",
+    "codex",
+    "opencode",
+    "gemini",
+    "antigravity",
+    "usage-tracker"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}
